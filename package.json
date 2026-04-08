@@ -1,0 +1,35 @@
+{
+  "name": "mci-dark",
+  "repository": "mci-dark",
+  "version": "1.0.5",
+  "description": "A dark VS Code theme built around lime, cyan, moss, and indigo.",
+  "license": "ISC",
+  "publisher": "graudusk",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "lime",
+    "cyan",
+    "moss",
+    "indigo"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Moss Cyan Indigo Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mci-dark-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "package": "npx @vscode/vsce package"
+  }
+}
