@@ -1,8 +1,16 @@
 {
   "name": "mci-dark",
-  "repository": "mci-dark",
-  "version": "1.0.5",
-  "description": "A dark VS Code theme built around lime, cyan, moss, and indigo.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/graudusk/mci-dark"
+  },
+  "bugs": {
+    "url": "https://github.com/graudusk/mci-dark/issues"
+  },
+  "homepage": "https://github.com/graudusk/mci-dark#readme",
+  "author": "Graudusk",
+  "version": "1.1.1",
+  "description": "A VS Code theme pack with Moss Cyan Indigo Dark and Midnight Synthwave Contrast. Designed for dark backgrounds, strong readability, and reduced eye strain.",
   "license": "ISC",
   "publisher": "graudusk",
   "engines": {
@@ -13,18 +21,31 @@
   ],
   "keywords": [
     "theme",
+    "themes",
     "dark theme",
-    "lime",
+    "synthwave",
+    "indigo",
     "cyan",
-    "moss",
-    "indigo"
+    "lime",
+    "high contrast",
+    "astigmatism",
+    "accessible"
   ],
+  "galleryBanner": {
+    "color": "#0A0F1C",
+    "theme": "dark"
+  },
   "contributes": {
     "themes": [
       {
         "label": "Moss Cyan Indigo Dark",
         "uiTheme": "vs-dark",
         "path": "./themes/mci-dark-color-theme.json"
+      },
+      {
+        "label": "Midnight Synthwave Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/midnight-synthwave-contrast-color-theme.json"
       }
     ]
   },
