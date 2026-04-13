@@ -302,6 +302,23 @@
         "background": "#D9C86F",
         "fontStyle": "bold"
       }
+    },
+    {
+      "name": "Brackets & Parentheses (force neutral)",
+      "scope": [
+        "punctuation.section",
+        "punctuation.section.block",
+        "punctuation.section.group",
+        "punctuation.section.array",
+        "punctuation.definition.parameters",
+        "punctuation.definition.arguments",
+        "meta.brace",
+        "meta.group",
+        "meta.block"
+      ],
+      "settings": {
+        "foreground": "#8B9A99"
+      }
     }
   ]
 }

@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.2.1
+
+### Moss Cyan Indigo Dark — Bracket & punctuation fix
+
+- Fixed remaining purple/indigo glow on brackets and parentheses
+- Added explicit overrides for language-specific punctuation scopes:
+  - `punctuation.section.*`
+  - `punctuation.definition.*`
+  - `meta.block`, `meta.group`, etc.
+- Ensured all brackets, parentheses, and structural delimiters use a neutral tone
+- Removed unintended color leakage from semantic/token scope overlaps
+
+### Result
+
+- Eliminated visual “glow” and blur on structural characters
+- Improved readability in JS/TS/JSX, especially in nested code
+- Reduced visual noise for users with astigmatism
+
 ## 1.2.0
 
 ### Moss Cyan Indigo Dark — Major readability overhaul
