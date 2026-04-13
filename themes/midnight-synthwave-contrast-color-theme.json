@@ -338,7 +338,6 @@
       "scope": ["invalid", "invalid.deprecated"],
       "settings": {
         "foreground": "#FFF4F6",
-        "background": "#4A2330",
         "fontStyle": "bold underline"
       }
     }

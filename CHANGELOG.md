@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.2.0
+
+### Moss Cyan Indigo Dark — Major readability overhaul
+
+- Rebuilt the theme from scratch to improve readability and reduce visual strain
+- Removed saturated purple/indigo tones that caused glow and blur (especially on brackets and punctuation)
+- Replaced “electric indigo” with a softer, more blue-leaning indigo palette
+- Shifted overall color balance toward more **earthy tones**:
+  - moss green, lime, and warm yellow now carry more of the visual structure
+  - cyan remains as a crisp accent for functions and operators
+- Neutralized punctuation (brackets, parentheses, delimiters) to reduce visual noise and bloom
+- Improved contrast using luminance/value instead of saturation alone
+- Updated terminal ANSI colors to align with the softer indigo and earthy palette
+- Reduced reliance on purple/magenta across the theme to avoid eye strain
+
+### Accessibility improvements
+
+- Tuned for users with **astigmatism**:
+  - reduced glow/bloom from high-saturation colors on dark backgrounds
+- Adjusted palette for **mild deutan (red-green color vision deficiency)**:
+  - improved distinction using brightness and hue separation
+  - reduced dependence on red/green contrast alone
+
+### Cleanup
+
+- Removed duplicate and conflicting token color rules
+- Improved consistency across editor, UI, and terminal colors
+- Better separation between syntax groups (keywords, types, functions, properties, JSON keys)
+
+---
+
+This update prioritizes long-session readability over visual intensity while preserving the original moss/cyan/indigo identity.
+
 ## 1.1.1
 
 - Refined Moss Cyan Indigo Dark for cleaner blue-indigo balance and calmer long-session readability
